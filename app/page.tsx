@@ -1,20 +1,15 @@
-import Nav from "@/components/sections/nav";
-import Hero from "@/components/sections/hero";
-import LogoCloud from "@/components/sections/logo-cloud";
-import Features from "@/components/sections/features";
-import HowItWorks from "@/components/sections/how-it-works";
-import Showcase from "@/components/sections/showcase";
-import Testimonials from "@/components/sections/testimonials";
-import Pricing from "@/components/sections/pricing";
-import Faq from "@/components/sections/faq";
-import Footer from "@/components/sections/footer";
+import Nav from "@/components/landing/nav";
+import Hero from "@/components/landing/hero";
+import LogoCloud from "@/components/landing/logo-cloud";
+import Features from "@/components/landing/features";
+import HowItWorks from "@/components/landing/how-it-works";
+import Showcase from "@/components/landing/showcase";
+import Testimonials from "@/components/landing/testimonials";
+import Pricing from "@/components/landing/pricing";
+import Faq from "@/components/landing/faq";
+import Footer from "@/components/landing/footer";
 
 
-export const metadata = {
-  title: "Aurora — Build at the speed of light",
-  description:
-    "Aurora is the studio for teams that ship faster than the brief.",
-};
 
 export default function AuroraPage() {
   return (

@@ -1,5 +1,6 @@
 import { ArrowRight, Play, Star, ArrowUpRight, Sparkles } from "lucide-react";
 import { Reveal, Stagger } from "@/components/ui/primitives";
+import Link from "next/link";
 
 const VIDEO_SRC =
   "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260506_081238_406ed0e3-5d83-436e-a512-0bbff7ec5b95.mp4";
@@ -67,12 +68,12 @@ export default function Hero() {
                   calm surface.
                 </p>
                 <div className="mt-8 flex flex-wrap items-center gap-3">
-                  <a
-                    href="#cta"
+                  <Link
+                    href="dashboard"
                     className="inline-flex items-center gap-2 h-10 px-5 rounded-xl bg-white text-[#0a0a12] text-sm font-medium hover:opacity-90 hover:-translate-y-px active:scale-[0.98] transition-all"
                   >
                     Start free trial <ArrowRight size={14} />
-                  </a>
+                  </Link>
                   <a
                     href="#showcase"
                     className="inline-flex items-center gap-2 h-10 px-5 rounded-xl bg-black/40 backdrop-blur-md border border-white/10 text-white text-sm font-medium hover:bg-black/60 transition-all"

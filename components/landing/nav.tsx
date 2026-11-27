@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { ArrowRight, Menu, X, Circle } from "lucide-react";
+import Link from "next/link";
 
 const LINKS = ["Features", "How it works", "Pricing", "FAQ"];
 
@@ -52,13 +53,13 @@ export default function Nav() {
           >
             Sign in
           </a>
-          <a
-            href="#cta"
+          <Link
+            href="dashboard"
             className="inline-flex items-center gap-1.5 h-9 px-4 rounded-xl bg-white text-[#0a0a12] text-sm font-medium hover:opacity-90 hover:-translate-y-px active:scale-[0.98] transition-all"
           >
             Get started
             <ArrowRight size={14} />
-          </a>
+          </Link>
           <button
             onClick={() => setOpen((o) => !o)}
             className="lg:hidden ml-1 w-9 h-9 grid place-items-center rounded-full border border-white/10"

@@ -8,7 +8,6 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://ui.abdulrahmanasif.dev"),
   title: "Aurora — Build at the speed of light",
   description:
     "Aurora is the studio for teams that ship faster than the brief. Design, deploy, and operate your product from a single, calm surface.",
